@@ -4,6 +4,8 @@
 
 Shows the spectrum from 1850 to 2650 MHz in six selectable ranges on the 128×64 SSD1306. The ESP32-S3's own Wi-Fi receiver acts as the SDR front end, so no extra RF hardware is needed.
 
+The I/Q capture and tuning code was ported from [ESP-SDR](https://github.com/ESPARGOS/esp-sdr) (an ESP-IDF project) to the Arduino framework with the help of [Claude](https://claude.ai).
+
 ## Hardware
 
 This firmware runs on the **CADSE board**. The hardware design files live in the CADSE hardware project:
