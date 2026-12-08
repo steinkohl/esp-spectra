@@ -1,5 +1,7 @@
 # Spectrum monitor (CADSE board)
 
+![Spectrum monitor running on the CADSE Dev Board, showing the 2.4 GHz Wi-Fi band](docs/cadse-spectrum.jpg)
+
 Shows the spectrum from 1850 to 2650 MHz in six selectable ranges on the 128×64 SSD1306. The ESP32-S3's own Wi-Fi receiver acts as the SDR front end, so no extra RF hardware is needed.
 
 ## Hardware
